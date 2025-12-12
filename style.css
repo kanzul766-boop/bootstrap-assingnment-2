@@ -1,0 +1,36 @@
+.navpart{
+    margin-left:50%;
+    gap:16.71px;
+}
+.greencolorwork{
+color:#fff;
+background-color: #4CAF4F;
+}
+.gncolor{
+    color: #4CAF4F;
+}
+.gycolor{
+    color: #4D4D4D;
+}
+.btn{
+    width:133.25px;
+    height: 36.49px;
+    gap:5.57px;
+}
+.greencolorwork:hover{
+background-color: #4CAF4F;
+color: #fff;
+}
+.column-7{
+margin-left:15%;
+margin-top: 100px;
+}
+.heroRow{
+    height: 416.95px;
+}
+span{
+    display: block;
+}
+.container-fluid {
+    width: 100%;
+}
